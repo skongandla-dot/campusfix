@@ -61,6 +61,6 @@ Open the folder in VS Code and use the Live Server extension (or just double-cli
 ## Team and contributions
 | Member | Reg. No. | Contribution |
 |---|---|---|
-| Nikitha | | Website code (HTML/CSS/JS) |
+| Nikitha |12605613 | Website code (HTML/CSS/JS) |
 | Anmol Thakur | 12608120 | Content, testing, GitHub and deployment |
-| Tara Nair | | Documentation, video script, submission file, viva material |
+| Tara Nair |12606600 | Documentation, video script, submission file, viva material |
